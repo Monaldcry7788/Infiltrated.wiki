@@ -2,6 +2,6 @@
 
 **- KillInfiltrated(player)**: Kill an infiltrated
 
-**- GetInfiltratedList()**: return alive infiltrated list
+**- List <Player> GetInfiltratedList**: return list of alive infiltrated
 
-**- GetInfiltrated**: return the infiltrated
+
